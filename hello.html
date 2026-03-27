@@ -1,1 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Broken Page</title>
+</head>
+<body>
 
+    <h1>Welcome to the Logic Trap</h1>
+
+    <p>This is a paragraph <b>with a bold tag that <i>closes in the wrong order</strong></b></i>.</p>
+
+    <div id="unique-box">Box A</div>
+    <div id="unique-box">Box B (This should have been a class)</div>
+
+    <h4>This is an H4, but we skipped H2 and H3</h4>
+
+    <a href="www.google.com">Click here to go to Google</a> 
+    <p><i>(Logic Error: This link will fail because it's missing "https://" – the browser will look for a file named "www.google.com" on your own computer instead.)</i></p>
+
+    <button onclick="alert('Form Submitted!')" type="reset">Submit Form</button>
+    <p><i>(Logic Error: The button says "Submit" and shows a success alert, but the type is "reset," which actually clears the data instead of sending it.)</i></p>
+
+</body>
+</html>
